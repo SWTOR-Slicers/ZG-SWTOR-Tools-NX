@@ -3,8 +3,8 @@
         "slotName": "meta",
         "charType": "pc",
         "charName": "",
-        "nppPath": "pcs.jedi_knight.male.human",
-        "bodyType": "bmn",
+        "nppPath": "pcs.jedi_knight.female.human",
+        "bodyType": "bfn",
         "ignore_mat_dds_paths": false,
         "prefer_legacy_materials": false,
         "errors": []
@@ -12,21 +12,21 @@
     {
         "slotName": "head",
         "models": [
-            "/art/dynamic/head/model/head_human_bmn_caucasian_a01.gr2"
+            "/art/dynamic/head/model/head_human_bfn_caucasian_a01.gr2"
         ],
         "materialInfo": {
-            "matPath": "/art/shaders/materials/head_human_bmn_caucasian_a01c01.mat",
+            "matPath": "/art/shaders/materials/head_human_caucasian_a01c01_f.mat",
             "ddsPaths": {
-                "paletteMap": "/art/dynamic/player_character/head/texture/___psd/modernization/head_human_caucasian_a01c01_m_h.dds",
+                "paletteMap": "/art/dynamic/player_character/head/texture/___psd/modernization/head_human_caucasian_a01c01_f_h.dds",
                 "paletteMaskMap": "/art/dynamic/player_character/head/texture/___psd/head_human_non_a01c01_u_m.dds",
-                "diffuseMap": "/art/dynamic/player_character/head/texture/___psd/modernization/head_human_caucasian_a01c01_m_d.dds",
-                "glossMap": "/art/dynamic/player_character/head/texture/___psd/modernization/head_human_caucasian_a01c01_m_s.dds",
-                "rotationMap": "/art/dynamic/player_character/head/texture/___psd/modernization/head_human_caucasian_a01c01_m_n.dds",
+                "diffuseMap": "/art/dynamic/player_character/head/texture/___psd/head_human_caucasian_a01c01_f_d.dds",
+                "glossMap": "/art/dynamic/player_character/head/texture/___psd/head_human_caucasian_a01c01_f_s.dds",
+                "rotationMap": "/art/dynamic/player_character/head/texture/___psd/modernization/head_human_caucasian_a01c01_f_n.dds",
                 "ageMap": "/art/dynamic/player_character/face_customization/age/age_non_non_none_u.dds",
-                "complexionMap": "/art/dynamic/player_character/face_customization/complexion/comp_human_non_eyebrow01_m.dds",
-                "facepaintMap": "/art/defaultassets/default_facepaint.dds",
+                "complexionMap": "/art/dynamic/player_character/face_customization/complexion/comp_human_non_eyebrow01_f.dds",
+                "facepaintMap": "/art/dynamic/player_character/face_customization/facepaint/facepaint_non_non_none_u.dds",
                 "directionMap": "/art/defaultassets/black.dds",
-                "animatedWrinkleMap": "/art/dynamic/player_character/face_customization/wrinkles/wrinkles_compressed_bmn_c01_wrinkles_stretched_bmn_c01_w.dds",
+                "animatedWrinkleMap": "/art/dynamic/player_character/face_customization/wrinkles/wrinkles_compressed_bfn_c01_wrinkles_stretched_bfn_c01_w.dds",
                 "animatedWrinkleMask": "/art/dynamic/player_character/face_customization/wrinkles/wrinkles_colormask01_wrinkles_colormask02_wm.dds"
             },
             "otherValues": {
@@ -39,9 +39,9 @@
                 "fleshBrightness": "0.1",
                 "palette1": [
                     "0.005",
-                    "0.53806",
-                    "0.1868",
-                    "0.8574"
+                    "0.6076",
+                    "0.1466",
+                    "0.4324"
                 ],
                 "palette2": [
                     "0",
@@ -50,14 +50,14 @@
                     "1"
                 ],
                 "palette1Specular": [
-                    "0.654902",
-                    "0.729412",
-                    "0.639216"
+                    "0.827451",
+                    "0.890196",
+                    "1.0"
                 ],
                 "palette2Specular": [
-                    "1",
-                    "1",
-                    "1"
+                    "0",
+                    "0.47451",
+                    "0"
                 ],
                 "palette1MetallicSpecular": [
                     "1.0",
@@ -65,9 +65,9 @@
                     "1.0"
                 ],
                 "palette2MetallicSpecular": [
-                    "1",
-                    "1",
-                    "1"
+                    "0",
+                    "0.47451",
+                    "0"
                 ],
                 "materialSkinIndex": "0"
             },
@@ -122,16 +122,16 @@
     {
         "slotName": "hand",
         "models": [
-            "/art/dynamic/hand/model/hand_naked_bmn_archetype.gr2"
+            "/art/dynamic/hand/model/hand_naked_bfn_archetype.gr2"
         ],
         "materialInfo": {
-            "matPath": "/art/shaders/materials/hand_naked_caucasian_young_a01c01_bmn.mat",
+            "matPath": "/art/shaders/materials/hand_naked_caucasian_young_a01c01_bfn.mat",
             "ddsPaths": {
-                "paletteMap": "/art/dynamic/player_character/outfit/all_naked_body/texture/___psd/hand_naked_caucasian_young_a01c01_bmn_h.dds",
+                "paletteMap": "/art/dynamic/player_character/outfit/all_naked_body/texture/___psd/hand_naked_caucasian_young_a01c01_bfn_h.dds",
                 "paletteMaskMap": "/art/dynamic/player_character/outfit/all_naked_body/texture/___psd/hand_naked_non_young_a01c01_u_m.dds",
-                "diffuseMap": "/art/dynamic/player_character/outfit/all_naked_body/texture/___psd/hand_naked_caucasian_young_a01c01_bmn_d.dds",
+                "diffuseMap": "/art/dynamic/player_character/outfit/all_naked_body/texture/___psd/hand_naked_caucasian_young_a01c01_bfn_d.dds",
                 "glossMap": "/art/dynamic/player_character/outfit/all_naked_body/texture/___psd/hand_naked_non_young_a01c01_u_s.dds",
-                "rotationMap": "/art/dynamic/player_character/outfit/all_naked_body/texture/___psd/hand_naked_caucasian_young_a01c01_bmn_n.dds",
+                "rotationMap": "/art/dynamic/player_character/outfit/all_naked_body/texture/___psd/hand_naked_caucasian_young_a01c01_bfn_n.dds",
                 "directionMap": "/art/defaultassets/black.dds"
             },
             "otherValues": {
@@ -144,9 +144,9 @@
                 "fleshBrightness": "0.1",
                 "palette1": [
                     "0.005",
-                    "0.53806",
-                    "0.1868",
-                    "0.8574"
+                    "0.6076",
+                    "0.1466",
+                    "0.4324"
                 ],
                 "palette2": [
                     "0",
@@ -155,9 +155,9 @@
                     "1"
                 ],
                 "palette1Specular": [
-                    "0.654902",
-                    "0.729412",
-                    "0.639216"
+                    "0.827451",
+                    "0.890196",
+                    "1.0"
                 ],
                 "palette2Specular": [
                     "0",
@@ -181,16 +181,16 @@
     {
         "slotName": "boot",
         "models": [
-            "/art/dynamic/boot/model/boot_naked_bmn_archetype.gr2"
+            "/art/dynamic/boot/model/boot_naked_bfn_archetype.gr2"
         ],
         "materialInfo": {
-            "matPath": "/art/shaders/materials/boot_naked_caucasian_young_a01c01_bmn.mat",
+            "matPath": "/art/shaders/materials/boot_naked_caucasian_young_a01c01_bfn.mat",
             "ddsPaths": {
-                "paletteMap": "/art/dynamic/player_character/outfit/all_naked_body/texture/___psd/boot_naked_caucasian_young_a01c01_bmn_h.dds",
+                "paletteMap": "/art/dynamic/player_character/outfit/all_naked_body/texture/___psd/boot_naked_caucasian_young_a01c01_bfn_h.dds",
                 "paletteMaskMap": "/art/dynamic/player_character/outfit/all_naked_body/texture/___psd/boot_naked_non_young_a01c01_u_m.dds",
-                "diffuseMap": "/art/dynamic/player_character/outfit/all_naked_body/texture/___psd/boot_naked_caucasian_young_a01c01_bmn_d.dds",
+                "diffuseMap": "/art/dynamic/player_character/outfit/all_naked_body/texture/___psd/boot_naked_caucasian_young_a01c01_bfn_d.dds",
                 "glossMap": "/art/dynamic/player_character/outfit/all_naked_body/texture/___psd/boot_naked_non_young_a01c01_u_s.dds",
-                "rotationMap": "/art/dynamic/player_character/outfit/all_naked_body/texture/___psd/boot_naked_caucasian_young_a01c01_bmn_n.dds",
+                "rotationMap": "/art/dynamic/player_character/outfit/all_naked_body/texture/___psd/boot_naked_caucasian_young_a01c01_bfn_n.dds",
                 "directionMap": "/art/defaultassets/black.dds"
             },
             "otherValues": {
@@ -203,9 +203,9 @@
                 "fleshBrightness": "0.1",
                 "palette1": [
                     "0.005",
-                    "0.53806",
-                    "0.1868",
-                    "0.8574"
+                    "0.6076",
+                    "0.1466",
+                    "0.4324"
                 ],
                 "palette2": [
                     "0",
@@ -214,9 +214,9 @@
                     "1"
                 ],
                 "palette1Specular": [
-                    "0.654902",
-                    "0.729412",
-                    "0.639216"
+                    "0.827451",
+                    "0.890196",
+                    "1.0"
                 ],
                 "palette2Specular": [
                     "0",
@@ -240,16 +240,16 @@
     {
         "slotName": "leg",
         "models": [
-            "/art/dynamic/leg/model/leg_underwear_bmn_archetype.gr2"
+            "/art/dynamic/leg/model/leg_underwear_bfn_archetype.gr2"
         ],
         "materialInfo": {
-            "matPath": "/art/shaders/materials/leg_pantskin_non_non_a01underwear02_m_v01.mat",
+            "matPath": "/art/shaders/materials/leg_pantskin_non_non_a01underwear02_f_v01.mat",
             "ddsPaths": {
-                "paletteMap": "/art/dynamic/player_character/outfit/all_naked_body/texture/___psd/leg_pantskin_non_non_a01underwear02_m_v01_h.dds",
-                "paletteMaskMap": "/art/dynamic/player_character/outfit/all_naked_body/texture/___psd/leg_pantskin_non_non_a01underwear02_m_v01_m.dds",
-                "diffuseMap": "/art/dynamic/player_character/outfit/all_naked_body/texture/___psd/leg_pantskin_non_non_a01underwear02_m_v01_d.dds",
-                "glossMap": "/art/dynamic/player_character/outfit/all_naked_body/texture/___psd/leg_pantskin_non_non_a01underwear02_m_v01_s.dds",
-                "rotationMap": "/art/dynamic/player_character/outfit/all_naked_body/texture/___psd/leg_pantskin_non_non_a01underwear02_m_v01_n.dds",
+                "paletteMap": "/art/dynamic/player_character/outfit/all_naked_body/texture/___psd/leg_pantskin_non_non_a01underwear02_f_v01_h.dds",
+                "paletteMaskMap": "/art/dynamic/player_character/outfit/all_naked_body/texture/___psd/leg_pantskin_non_non_a01underwear02_f_v01_m.dds",
+                "diffuseMap": "/art/dynamic/player_character/outfit/all_naked_body/texture/___psd/leg_pantskin_non_non_a01underwear02_f_v01_d.dds",
+                "glossMap": "/art/dynamic/player_character/outfit/all_naked_body/texture/___psd/leg_pantskin_non_non_a01underwear02_f_v01_s.dds",
+                "rotationMap": "/art/dynamic/player_character/outfit/all_naked_body/texture/___psd/leg_pantskin_non_non_a01underwear02_f_v01_n.dds",
                 "directionMap": "/art/defaultassets/black.dds"
             },
             "otherValues": {
@@ -299,31 +299,31 @@
     {
         "slotName": "chest",
         "models": [
-            "/art/dynamic/chest/model/chest_naked_bmn_archetype.gr2"
+            "/art/dynamic/chest/model/chest_tightskin_bfn_archetype.gr2"
         ],
         "materialInfo": {
-            "matPath": "/art/shaders/materials/chest_naked_caucasian_young_a01c01_bmn.mat",
+            "matPath": "/art/shaders/materials/chest_tightskin_non_non_a01underwear02_f.mat",
             "ddsPaths": {
-                "paletteMap": "/art/dynamic/player_character/outfit/all_naked_body/texture/___psd/chest_naked_caucasian_young_a01c01_bmn_h.dds",
-                "paletteMaskMap": "/art/dynamic/player_character/outfit/all_naked_body/texture/___psd/chest_naked_non_young_a01c01_u_m.dds",
-                "diffuseMap": "/art/dynamic/player_character/outfit/all_naked_body/texture/___psd/chest_naked_caucasian_young_a01c01_bmn_d.dds",
-                "glossMap": "/art/dynamic/player_character/outfit/all_naked_body/texture/___psd/chest_naked_non_young_a01c01_u_s.dds",
-                "rotationMap": "/art/dynamic/player_character/outfit/all_naked_body/texture/___psd/chest_naked_caucasian_young_a01c01_bmn_n.dds",
+                "paletteMap": "/art/dynamic/player_character/outfit/all_naked_body/texture/___psd/chest_tightskin_non_non_a01underwear02_f_h.dds",
+                "paletteMaskMap": "/art/dynamic/player_character/outfit/all_naked_body/texture/___psd/chest_tightskin_non_non_a01underwear02_f_m.dds",
+                "diffuseMap": "/art/dynamic/player_character/outfit/all_naked_body/texture/___psd/chest_tightskin_non_non_a01underwear02_f_d.dds",
+                "glossMap": "/art/dynamic/player_character/outfit/all_naked_body/texture/___psd/chest_tightskin_non_non_a01underwear02_f_s.dds",
+                "rotationMap": "/art/dynamic/player_character/outfit/all_naked_body/texture/___psd/chest_tightskin_non_non_a01underwear02_f_n.dds",
                 "directionMap": "/art/defaultassets/black.dds"
             },
             "otherValues": {
-                "derived": "SkinB",
+                "derived": "Garment",
                 "flush": [
-                    "0.47451",
-                    "0.121569",
-                    "0.121569"
+                    "0",
+                    "0",
+                    "0"
                 ],
-                "fleshBrightness": "0.1",
+                "fleshBrightness": "0",
                 "palette1": [
-                    "0.005",
-                    "0.53806",
-                    "0.1868",
-                    "0.8574"
+                    "0",
+                    "0.5",
+                    "0",
+                    "1"
                 ],
                 "palette2": [
                     "0",
@@ -332,23 +332,23 @@
                     "1"
                 ],
                 "palette1Specular": [
-                    "0.654902",
-                    "0.729412",
-                    "0.639216"
+                    "0",
+                    "0",
+                    "0"
                 ],
                 "palette2Specular": [
+                    "1",
                     "0",
-                    "0.482353",
                     "0"
                 ],
                 "palette1MetallicSpecular": [
-                    "1.0",
-                    "1.0",
-                    "1.0"
+                    "0",
+                    "0",
+                    "0"
                 ],
                 "palette2MetallicSpecular": [
+                    "1",
                     "0",
-                    "0.482353",
                     "0"
                 ],
                 "materialSkinIndex": "1"
@@ -363,14 +363,14 @@
                 {
                     "slotName": "boot",
                     "materialInfo": {
-                        "matPath": "/art/shaders/materials/boot_naked_caucasian_young_a01c01_bmn.mat"
+                        "matPath": "/art/shaders/materials/boot_naked_caucasian_young_a01c01_bfn.mat"
                     },
                     "ddsPaths": {
-                        "paletteMap": "/art/dynamic/player_character/outfit/all_naked_body/texture/___psd/boot_naked_caucasian_young_a01c01_bmn_h.dds",
+                        "paletteMap": "/art/dynamic/player_character/outfit/all_naked_body/texture/___psd/boot_naked_caucasian_young_a01c01_bfn_h.dds",
                         "paletteMaskMap": "/art/dynamic/player_character/outfit/all_naked_body/texture/___psd/boot_naked_non_young_a01c01_u_m.dds",
-                        "diffuseMap": "/art/dynamic/player_character/outfit/all_naked_body/texture/___psd/boot_naked_caucasian_young_a01c01_bmn_d.dds",
+                        "diffuseMap": "/art/dynamic/player_character/outfit/all_naked_body/texture/___psd/boot_naked_caucasian_young_a01c01_bfn_d.dds",
                         "glossMap": "/art/dynamic/player_character/outfit/all_naked_body/texture/___psd/boot_naked_non_young_a01c01_u_s.dds",
-                        "rotationMap": "/art/dynamic/player_character/outfit/all_naked_body/texture/___psd/boot_naked_caucasian_young_a01c01_bmn_n.dds",
+                        "rotationMap": "/art/dynamic/player_character/outfit/all_naked_body/texture/___psd/boot_naked_caucasian_young_a01c01_bfn_n.dds",
                         "directionMap": "/art/defaultassets/black.dds"
                     },
                     "otherValues": {
@@ -383,9 +383,9 @@
                         "fleshBrightness": "0.1",
                         "palette1": [
                             "0.005",
-                            "0.53806",
-                            "0.1868",
-                            "0.8574"
+                            "0.6076",
+                            "0.1466",
+                            "0.4324"
                         ],
                         "palette2": [
                             "0",
@@ -394,9 +394,9 @@
                             "1"
                         ],
                         "palette1Specular": [
-                            "0.654902",
-                            "0.729412",
-                            "0.639216"
+                            "0.827451",
+                            "0.890196",
+                            "1.0"
                         ],
                         "palette2Specular": [
                             "0",
@@ -418,14 +418,14 @@
                 {
                     "slotName": "chest",
                     "materialInfo": {
-                        "matPath": "/art/shaders/materials/chest_naked_caucasian_young_a01c01_bmn.mat"
+                        "matPath": "/art/shaders/materials/chest_naked_caucasian_young_a01c01_bfn.mat"
                     },
                     "ddsPaths": {
-                        "paletteMap": "/art/dynamic/player_character/outfit/all_naked_body/texture/___psd/chest_naked_caucasian_young_a01c01_bmn_h.dds",
+                        "paletteMap": "/art/dynamic/player_character/outfit/all_naked_body/texture/___psd/chest_naked_caucasian_young_a01c01_bfn_h.dds",
                         "paletteMaskMap": "/art/dynamic/player_character/outfit/all_naked_body/texture/___psd/chest_naked_non_young_a01c01_u_m.dds",
-                        "diffuseMap": "/art/dynamic/player_character/outfit/all_naked_body/texture/___psd/chest_naked_caucasian_young_a01c01_bmn_d.dds",
+                        "diffuseMap": "/art/dynamic/player_character/outfit/all_naked_body/texture/___psd/chest_naked_caucasian_young_a01c01_bfn_d.dds",
                         "glossMap": "/art/dynamic/player_character/outfit/all_naked_body/texture/___psd/chest_naked_non_young_a01c01_u_s.dds",
-                        "rotationMap": "/art/dynamic/player_character/outfit/all_naked_body/texture/___psd/chest_naked_caucasian_young_a01c01_bmn_n.dds",
+                        "rotationMap": "/art/dynamic/player_character/outfit/all_naked_body/texture/___psd/chest_naked_caucasian_young_a01c01_bfn_n.dds",
                         "directionMap": "/art/defaultassets/black.dds"
                     },
                     "otherValues": {
@@ -438,9 +438,9 @@
                         "fleshBrightness": "0.1",
                         "palette1": [
                             "0.005",
-                            "0.53806",
-                            "0.1868",
-                            "0.8574"
+                            "0.6076",
+                            "0.1466",
+                            "0.4324"
                         ],
                         "palette2": [
                             "0",
@@ -449,13 +449,13 @@
                             "1"
                         ],
                         "palette1Specular": [
-                            "0.654902",
-                            "0.729412",
-                            "0.639216"
+                            "0.827451",
+                            "0.890196",
+                            "1.0"
                         ],
                         "palette2Specular": [
                             "0",
-                            "0.482353",
+                            "0.47451",
                             "0"
                         ],
                         "palette1MetallicSpecular": [
@@ -465,7 +465,7 @@
                         ],
                         "palette2MetallicSpecular": [
                             "0",
-                            "0.482353",
+                            "0.47451",
                             "0"
                         ]
                     }
@@ -473,14 +473,14 @@
                 {
                     "slotName": "hand",
                     "materialInfo": {
-                        "matPath": "/art/shaders/materials/hand_naked_caucasian_young_a01c01_bmn.mat"
+                        "matPath": "/art/shaders/materials/hand_naked_caucasian_young_a01c01_bfn.mat"
                     },
                     "ddsPaths": {
-                        "paletteMap": "/art/dynamic/player_character/outfit/all_naked_body/texture/___psd/hand_naked_caucasian_young_a01c01_bmn_h.dds",
+                        "paletteMap": "/art/dynamic/player_character/outfit/all_naked_body/texture/___psd/hand_naked_caucasian_young_a01c01_bfn_h.dds",
                         "paletteMaskMap": "/art/dynamic/player_character/outfit/all_naked_body/texture/___psd/hand_naked_non_young_a01c01_u_m.dds",
-                        "diffuseMap": "/art/dynamic/player_character/outfit/all_naked_body/texture/___psd/hand_naked_caucasian_young_a01c01_bmn_d.dds",
+                        "diffuseMap": "/art/dynamic/player_character/outfit/all_naked_body/texture/___psd/hand_naked_caucasian_young_a01c01_bfn_d.dds",
                         "glossMap": "/art/dynamic/player_character/outfit/all_naked_body/texture/___psd/hand_naked_non_young_a01c01_u_s.dds",
-                        "rotationMap": "/art/dynamic/player_character/outfit/all_naked_body/texture/___psd/hand_naked_caucasian_young_a01c01_bmn_n.dds",
+                        "rotationMap": "/art/dynamic/player_character/outfit/all_naked_body/texture/___psd/hand_naked_caucasian_young_a01c01_bfn_n.dds",
                         "directionMap": "/art/defaultassets/black.dds"
                     },
                     "otherValues": {
@@ -493,9 +493,9 @@
                         "fleshBrightness": "0.1",
                         "palette1": [
                             "0.005",
-                            "0.53806",
-                            "0.1868",
-                            "0.8574"
+                            "0.6076",
+                            "0.1466",
+                            "0.4324"
                         ],
                         "palette2": [
                             "0",
@@ -504,9 +504,9 @@
                             "1"
                         ],
                         "palette1Specular": [
-                            "0.654902",
-                            "0.729412",
-                            "0.639216"
+                            "0.827451",
+                            "0.890196",
+                            "1.0"
                         ],
                         "palette2Specular": [
                             "0",
@@ -528,14 +528,14 @@
                 {
                     "slotName": "leg",
                     "materialInfo": {
-                        "matPath": "/art/shaders/materials/leg_naked_caucasian_young_a01c01_bmn.mat"
+                        "matPath": "/art/shaders/materials/leg_naked_caucasian_young_a01c01_bfn.mat"
                     },
                     "ddsPaths": {
-                        "paletteMap": "/art/dynamic/player_character/outfit/all_naked_body/texture/___psd/leg_naked_caucasian_young_a01c01_bmn_h.dds",
+                        "paletteMap": "/art/dynamic/player_character/outfit/all_naked_body/texture/___psd/leg_naked_caucasian_young_a01c01_bfn_h.dds",
                         "paletteMaskMap": "/art/dynamic/player_character/outfit/all_naked_body/texture/___psd/leg_naked_non_young_a01c01_u_m.dds",
-                        "diffuseMap": "/art/dynamic/player_character/outfit/all_naked_body/texture/___psd/leg_naked_caucasian_young_a01c01_bmn_d.dds",
+                        "diffuseMap": "/art/dynamic/player_character/outfit/all_naked_body/texture/___psd/leg_naked_caucasian_young_a01c01_bfn_d.dds",
                         "glossMap": "/art/dynamic/player_character/outfit/all_naked_body/texture/___psd/leg_naked_non_young_a01c01_u_s.dds",
-                        "rotationMap": "/art/dynamic/player_character/outfit/all_naked_body/texture/___psd/leg_naked_caucasian_young_a01c01_bmn_n.dds",
+                        "rotationMap": "/art/dynamic/player_character/outfit/all_naked_body/texture/___psd/leg_naked_caucasian_young_a01c01_bfn_n.dds",
                         "directionMap": "/art/defaultassets/black.dds"
                     },
                     "otherValues": {
@@ -548,9 +548,9 @@
                         "fleshBrightness": "0.1",
                         "palette1": [
                             "0.005",
-                            "0.53806",
-                            "0.1868",
-                            "0.8574"
+                            "0.6076",
+                            "0.1466",
+                            "0.4324"
                         ],
                         "palette2": [
                             "0",
@@ -559,9 +559,9 @@
                             "1"
                         ],
                         "palette1Specular": [
-                            "0.654902",
-                            "0.729412",
-                            "0.639216"
+                            "0.827451",
+                            "0.890196",
+                            "1.0"
                         ],
                         "palette2Specular": [
                             "0",
