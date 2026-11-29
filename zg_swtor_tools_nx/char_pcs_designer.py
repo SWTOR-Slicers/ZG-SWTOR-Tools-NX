@@ -1187,7 +1187,7 @@ def process_pcs_data(self, context, ami_data, bodytype_code, pcs_node_fqn):
     leg_models = ["/art/dynamic/leg/model/leg_underwear_[bt]_archetype.gr2"]  # models accumulate in a list
     leg_models = [process_wildcards(item, bodytype_code) for item in leg_models]
     
-    # chest material
+    # Leg material
     leg_material_filepath = "/art/shaders/materials/leg_pantskin_non_non_a01underwear02_[gen]_v01.mat"
     leg_material_filepath = process_wildcards(leg_material_filepath, bodytype_code)
     leg_material_data = get_matfile_data(os.path.normpath( f'{swtor_resources_variable_folderpath}{leg_material_filepath}') )
@@ -1906,13 +1906,13 @@ def process_pcs_data(self, context, ami_data, bodytype_code, pcs_node_fqn):
             "materialInfo": {
                 "matPath": chest_material_filepath,
                 "ddsPaths": {
-                    "paletteMap":       skinmaterials_data['chest']["PaletteMap"]["value"] + ".dds",
-                    "paletteMaskMap":   skinmaterials_data['chest']["PaletteMaskMap"]["value"] + ".dds",
-                    "diffuseMap":       skinmaterials_data['chest']["DiffuseMap"]["value"] + ".dds",
-                    "glossMap":         skinmaterials_data['chest']["GlossMap"]["value"] + ".dds",
-                    "rotationMap":      skinmaterials_data['chest']["RotationMap1"]["value"] + ".dds",
-                    # directionMap not upported right now in Atroxa's add-on, but maybe in Crunch's.
-                    "directionMap":     skinmaterials_data['chest']["DirectionMap"]["value"] + ".dds",  # Filled with a default black if none
+                    "paletteMap":       chest_material_data["PaletteMap"]["value"] + ".dds",
+                    "paletteMaskMap":   chest_material_data["PaletteMaskMap"]["value"] + ".dds",
+                    "diffuseMap":       chest_material_data["DiffuseMap"]["value"] + ".dds",
+                    "glossMap":         chest_material_data["GlossMap"]["value"] + ".dds",
+                    "rotationMap":      chest_material_data["RotationMap1"]["value"] + ".dds",
+                    # directionMap not supported right now in Atroxa's add-on, but maybe in Crunch's.
+                    "directionMap":     chest_material_data["DirectionMap"]["value"] + ".dds",  # Filled with a default black if none
                 },
                 "otherValues": {
                     "derived": chest_material_data["Derived"],
@@ -2332,7 +2332,8 @@ def generate_character(self, context):
         result = bpy.ops.import_mesh.gr2_json(
             # These ones are determined by us
             filepath = paths_json_filepath,
-            prefer_legacy_materials              = context.scene.zgswtor_pcs_full_legacy_mode,
+            prefer_legacy_materials              = (context.scene.zgswtor_pcs_full_legacy_mode or
+                                                    context.scene.zgswtor_pcs_mixed_legacy_mode),
             ignore_mat_dds_paths                 = True,
             correct_twilek_eyes_uv               = False,  # This one we need to think about
             job_results_rich                     = False,
@@ -2636,19 +2637,24 @@ class ZGSWTOR_PCS_OT_designer(Operator):
     bl_description = (
         "Assembles a SWTOR Player Character per its settings in SWTOR's Appearance Designer Kiosk\n"
         "\n"
-        "We recommend using the settings shown in the Appearance Designer Kiosk instead of\n"
-        "the ones used at character creation, as the latter hides unlocked Cartel Market\n"
-        "customizations and renumbers the rest, while the former lists them all.\n"
-        "\n"
-        "There is an Appearance Designer Kiosk at the Cartel Bazaar in the Fleets' stations\n"
-        "where a player character's settings can be read for free."
-        "\n"
-        "\n"
         "Requires:\n"
         "• Setting in the SWTOR IO Tools preferences panel's Resources Directory field\n"
         "   the path to a SWTOR assets extraction's 'resources' folder.\n"
-        "   Filling the Legacy Resources Directory field is optional.\n"
-
+        "• Filling the Legacy Resources Directory field is optional.\n"
+        "\n"
+        "We recommend using the settings shown in the Appearance Designer Kiosk instead of\n"
+        "the ones used at character creation, as the latter hides unlocked Cartel Market\n"
+        "customizations and renumbers the rest.\n"
+        "\n"
+        "ABOUT THE PRECISION OF THIS PC DESIGNER:\n"
+        "\n"
+        "Its Sliders settings are derived from the game's data, but once those reach\n"
+        "Cartel Market unlocks or BioWare/Broadsword's additions to the original sets,\n"
+        "the situation becomes increasingly unpredictable: in SWTOR's own Designer\n"
+        "the numbers besides the sliders lose their consecutive order.\n"
+        "\n"
+        "We think this might be mediated by the servers, maybe depending on the order\n"
+        "in which the unlocks and purchases were made, or on some randomization."
     )
     bl_options = {'REGISTER', 'UNDO'}
 
@@ -2824,7 +2830,6 @@ def register():
             "This provides the old-style Player Characters' stylized skin textures\n"
             "while keeping all the new colors from the modernization available."
             "\n"
-            "\n"
             "Requires:\n"
             "• Setting in the SWTOR IO Tools preferences panel's Legacy Resources Directory field\n"
             "   the path to a full SWTOR assets extraction's 'resources' folder older than\n"
@@ -2849,6 +2854,7 @@ def register():
             "For example, Imperial Zabrak Sith Warrior's current skin color #5 was originally #4.\n"
             "SWTOR automatically re-adjusted the relevant sliders with Game Updates 7.7 and 7.7.1.\n"
             "\n"
+            "(The same issues regarding unlocks and CM items might apply, though)\n"
             "\n"
             "Requires:\n"
             "• Setting in the SWTOR IO Tools preferences panel's Legacy Resources Directory field\n"
