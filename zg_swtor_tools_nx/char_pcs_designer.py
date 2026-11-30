@@ -1619,17 +1619,15 @@ def process_pcs_data(self, context, ami_data, bodytype_code, pcs_node_fqn):
                 "materialInfo": {
                     "matPath": facehair_material_filepath,
                     "ddsPaths": {
-                        "ddsPaths": {
-                            "paletteMap":       facehair_material_data["PaletteMap"]["value"] + ".dds",
-                            "paletteMaskMap":   facehair_material_data["PaletteMaskMap"]["value"] + ".dds",
-                            "diffuseMap":       facehair_material_data["DiffuseMap"]["value"] + ".dds",
-                            "glossMap":         facehair_material_data["GlossMap"]["value"] + ".dds",
-                            "rotationMap":      facehair_material_data["RotationMap1"]["value"] + ".dds",
-                            # directionMap not upported right now in Atroxa's add-on, but maybe in Crunch's.
-                            # WrinkleMaps have "variable" maps, but naming scheme seems 
-                            # Consistent enough for the parser to deduce them with just these:
-                            "directionMap":     facehair_material_data["DirectionMap"]["value"] + ".dds",  # Filled with a default black if none
-                        }
+                        "paletteMap":       facehair_material_data["PaletteMap"]["value"] + ".dds",
+                        "paletteMaskMap":   facehair_material_data["PaletteMaskMap"]["value"] + ".dds",
+                        "diffuseMap":       facehair_material_data["DiffuseMap"]["value"] + ".dds",
+                        "glossMap":         facehair_material_data["GlossMap"]["value"] + ".dds",
+                        "rotationMap":      facehair_material_data["RotationMap1"]["value"] + ".dds",
+                        # directionMap not upported right now in Atroxa's add-on, but maybe in Crunch's.
+                        # WrinkleMaps have "variable" maps, but naming scheme seems 
+                        # Consistent enough for the parser to deduce them with just these:
+                        "directionMap":     facehair_material_data["DirectionMap"]["value"] + ".dds",  # Filled with a default black if none
                     },
                     "otherValues": {
                         "derived": facehair_material_data["Derived"],
